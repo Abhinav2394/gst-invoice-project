@@ -1,0 +1,4 @@
+python-telegram-bot==22.8
+google-genai
+python-dotenv==1.0.1
+httpx
